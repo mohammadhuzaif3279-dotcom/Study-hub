@@ -1,4 +1,4 @@
-# Study-hub
+# Study-hud
 Provide important note for class 9th
 
 <!DOCTYPE html>
